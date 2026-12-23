@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieHub</title>
+
+    <link rel="stylesheet" href="./output.css">
+    
+</head>
+
+<body class="min-h-screen bg-[#080b14] text-white">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 border-b border-white/10 bg-[#080b14]/95 backdrop-blur-xl">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+
+            <div class="text-2xl font-black tracking-tight flex gap-2 items-center">
+                <svg class="w-7 h-7 text-red-600" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                        d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2zm0 2v3h2.5l1.5-3H4zm4.5 0l-1.5 3h3l1.5-3H8.5zm5 0l-1.5 3h3l1.5-3h-3zm5 0l-1.5 3H20V6h-1.5zM4 11v7h16v-7H4z" />
+                </svg>
+                <a href="index.html" >
+                    Movie<span class="text-red-500">Hub</span>
+                </a>
+            </div>
+
+            <div class="hidden items-center gap-8 text-sm text-gray-400 md:flex">
+                <a href="index.html" class="text-white hover:text-red-500">Home</a>
+                <a href="#movieHub" class="hover:text-red-500">Discover</a>
+            </div>
+
+            <button id="hamburger" class=" md:hidden" >
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+
+            <div id="options"
+                class="absolute right-5 top-16 hidden w-44 rounded-xl border border-white/10 bg-[#151a29] p-3 shadow-xl md:hidden">
+                <a href="index.html" class="block rounded-lg px-3 py-2 text-sm hover:bg-white/10">Home</a>
+                <a href="#movieHub" class="block rounded-lg px-3 py-2 text-sm hover:bg-white/10">Discover</a>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <main class="mx-auto max-w-7xl px-6">
+
+        <section class="py-24 text-center md:py-32">
+
+            <p class="mb-5 text-xs font-bold uppercase tracking-[0.35em] text-red-500">
+                Your Movie Destination
+            </p>
+
+            <h1 class="text-4xl font-black leading-tight sm:text-6xl md:text-7xl">
+                Discover Movies
+                <span class="block text-red-500">Worth Watching.</span>
+            </h1>
+
+            <p class="mx-auto mt-6 max-w-xl text-sm leading-7 text-gray-400 md:text-base">
+                Explore thousands of movies, discover hidden gems and find your next favourite film.
+            </p>
+
+            <!-- Search -->
+            <form id="movieForm"
+                class="mx-auto mt-10 flex max-w-2xl flex-col gap-3 rounded-2xl border border-white/10 bg-[#121827] p-3 shadow-2xl sm:flex-row">
+
+                <input type="text" id="movieInput" placeholder="Search movies by title..."
+                    class="min-w-0 flex-1 rounded-xl bg-transparent px-5 py-4 text-sm text-white outline-none placeholder:text-gray-500">
+
+                <button type="submit"
+                    class="rounded-xl bg-red-600 px-8 py-4 text-sm font-bold transition hover:bg-red-500 active:scale-95">
+                    Search Movies
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Movies -->
+        <section class="pb-24">
+
+            <div class="mb-8">
+                <p class="mb-2 text-xs font-bold uppercase tracking-[0.25em] text-red-500">
+                    Explore Collection
+                </p>
+
+                <h2 class="text-3xl font-bold md:text-4xl">
+                    Popular Movies
+                </h2>
+            </div>
+
+            <div id="movieHub" class="grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-8 text-center">
+        <p class="text-sm text-gray-500">
+            © 2026 MovieHub. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="./index.js"></script>
+
+</body>
+
+</html>
